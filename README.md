@@ -10,8 +10,8 @@ I am a beginner in software development and editing, focused on building a solid
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Languages](COLE_HTTPS_AQUIskillicons.dev/icons?i=py,cs&theme=dark) |
-| **Tools** | ![Tools](COLE_HTTPS_AQUIskillicons.dev/icons?i=vscode,git,github&theme=dark) |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=py,cs&theme=dark) |
+| **Tools** | ![Tools](https://skillicons.dev/icons?i=vscode,git,github&theme=dark) |
 
 <br/>
 
