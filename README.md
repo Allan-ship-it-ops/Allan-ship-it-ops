@@ -5,7 +5,7 @@
 </div>
 
 
-![Banner](./Banner.png)
+![Banner](./Allan-ship-it-ops.svg)
 
 ### `{ about_me }`
 
