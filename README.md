@@ -2,7 +2,11 @@
 <br/>
 
 ![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
-![Static Badge](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git, cs" />
+  </a>
+</p>
 ![Static Badge](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00E5FF)
 ![Static Badge](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8)
 
