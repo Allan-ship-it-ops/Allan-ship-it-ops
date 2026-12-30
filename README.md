@@ -1,3 +1,5 @@
+![https://capsule-render.vercel.app/api?type=soft&height=180&color=0%3A0d1117%2C50%3A0d1b2a%2C100%3A0d1117&section=header&reversal=false&text=Allan-ships-it-ops&textBg=false&fontColor=00E5FF&fontSize=45&fontAlign=50&fontAlignY=30&animation=twinkling&rotate=0&strokeWidth=0&desc=Python+%E2%80%A2+C%23+%E2%80%A2+VS+Code&descSize=16&descAlign=50&descAlignY=70)
+
 ### `{ about_me }`
 
 I am a beginner in software development and editing, focused on building a solid foundation in programming. I am currently studying logic, automation, and application development using **Python**, **C#**, and **VS Code**, always aiming to grow one project at a time.
