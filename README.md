@@ -3,7 +3,6 @@
 
 ![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
 ![Static Badge](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8)
-data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTEyIDFMMyA2LjJ2MTEuNkwxMiAyM2w5LTUuMlY2LjJMMTIgMXptMCAzLjFsNiAzLjV2Ny4xbC02IDMuNS02LTMuNVY3LjZsNi0zLjV6bS0uNiA0LjRjLTEuOCAwLTMuMiAxLjQtMy4yIDMuMnMxLjQgMy4yIDMuMiAzLjJjMSAwIDEuOS0uNSAyLjUtMS4ybC0xLjEtLjhjLS4zLjQtLjguNy0xLjQuNy0xIDAtMS44LS44LTEuOC0xLjhzLjgtMS44IDEuOC0xLjhjLjYgMCAxLjEuMyAxLjQuN2wxLjEtLjhjLS42LS44LTEuNS0xLjMtMi41LTEuM3ptNC41LjhoLS44djEuMWgtMS4xdi44aDEuMXYxLjFoLS44di44aC44djEuMWguOHYtMS4xaDF2LS44aC0xdi0xLjFoMXYtLjhoLTFWOS4zaC0uOHYxLjFoLS44di0xLjF6Ii8+PC9zdmc+
 ![Static Badge](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00E5FF)
 ![Static Badge](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8)
 
