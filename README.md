@@ -31,7 +31,7 @@ I am a beginner in software development and editing, focused on building a solid
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Allan-ship-it-ops%20&theme=tokyonight&hide_border=verdadeiro&short_numbers=falso)](https://git.io/streak-stats)
+![GitHub Streak](https://streak-stats.demolab.com?user=Allan-ship-it-ops&theme=dark&background=0D1117&border=1F2937&ring=00E5FF&fire=00E5FF&currStreakNum=FFFFFF&sideNums=00E5FF&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=8B949E)
 
 </div>
 
