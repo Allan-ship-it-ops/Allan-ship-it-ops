@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-<!--
-**Allan-ship-it-ops/Allan-ship-it-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://vercel.app" width="100%" alt="Banner" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+### `{ about_me }`
+
+Sou iniciante em desenvolvimento e edição de software, focado em construir uma base sólida na programação. Atualmente estudo lógica, automação e criação de aplicações utilizando **Python**, **C#** e **VS Code**, sempre buscando evoluir um projeto de cada vez.
+
+* **Foco atual:** Fundamentos de programação, scripts e estruturação de código.
+* **Ambiente:** Configuração e produtividade no Visual Studio Code.
+* **Objetivo:** Transformar ideias em software funcional e bem organizado.
+
+<br/>
+
+### `{ stack }`
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Linguagens** | ![Python](https://shields.io) ![C#](https://shields.io) |
+| **Ferramentas** | ![VS Code](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
+
+<br/>
+
+### `{ projects }`
+
+| Em Construção | Próximos Passos |
+| :--- | :--- |
+| Projetos de estudo em **Python** e **C#** sendo desenvolvidos e organizados em breve. | Exploração de novas bibliotecas, automações e boas práticas de código. |
