@@ -1,5 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00E5FF&center=true&width=435&lines=Estudando+Python+%26+C%23)](https://git.io/typing-svg)
-
+https://readme-typing-svg.demolab.com/demo/?color=00E5FF&center=true&vCenter=true&multiline=true&lines=Studying+Python+%26+C%23;Creating+one+project+per+time.
 <br/>
 
 <div align="center">
