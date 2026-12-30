@@ -1,12 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=true&width=435&lines=Studying+Python+%26+C%23;Creating+one+project+per+time.)](https://git.io/typing-svg)
 <br/>
 
-<div align="center">
-  <img src="https://vercel.app•%20C%23%20•%20VS%20Code&descSize=16&descColor=00E5FF&descAlignY=75" width="100%" alt="Banner" />
-</div>
-
-<br/>
-
 ![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
 ![Static Badge](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8)
 
