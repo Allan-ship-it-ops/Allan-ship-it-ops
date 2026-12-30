@@ -43,3 +43,16 @@ I am a beginner in software development and editing, focused on building a solid
 | Under Construction | Next Steps |
 | :--- | :--- |
 | Study projects in **Python** and **C#** currently being developed and organized. | Exploring new libraries, automation scripts, and clean coding practices. |
+
+<br/>
+
+### `{ special_thanks }`
+
+```python
+haters_log = {
+    "FênixSpeedy": {
+        "comment": "Melhore",
+        "contribution": "Motivação gratuita pra v2.0",
+        "own_github_profile": None  # 404 Not Found
+    }
+}
