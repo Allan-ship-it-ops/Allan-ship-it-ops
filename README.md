@@ -27,6 +27,17 @@ I am a beginner in software development and editing, focused on building a solid
 
 <br/>
 
+### `{ stats }`
+
+<div align="center">
+
+![GitHub Streak](./profile/streak.svg)
+
+</div>
+
+<br/>
+
+
 ### `{ projects }`
 
 | Under Construction | Next Steps |
