@@ -5,7 +5,7 @@
 </div>
 
 
-![Banner](./Banner.png))
+![Banner](./Banner.png)
 
 ### `{ about_me }`
 
