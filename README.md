@@ -1,6 +1,7 @@
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00E5FF&center=true&width=435&lines=Maintenable;Python+%26+C%23%2C+Automation%2C+Clean+Code)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00E5FF&center=true&width=435&lines=Maintenable;Python+%26+C%23%;Automation;Clean+Code)](https://git.io/typing-svg)
 </div>
+
 
 ![Banner](https://capsule-render.vercel.app/api?type=soft&height=180&color=0%3A0d1117%2C50%3A0d1b2a%2C100%3A0d1117&section=header&reversal=false&text=Allan-ships-it-ops&textBg=false&fontColor=00E5FF&fontSize=45&fontAlign=50&fontAlignY=30&animation=twinkling&rotate=0&strokeWidth=0&desc=Python+%E2%80%A2+C%23+%E2%80%A2+VS+Code&descSize=16&descAlign=50&descAlignY=70)
 
