@@ -1,4 +1,4 @@
-https://readme-typing-svg.demolab.com/demo/?color=00E5FF&center=true&vCenter=true&multiline=true&lines=Studying+Python+%26+C%23;Creating+one+project+per+time.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=true&width=435&lines=Studying+Python+%26+C%23;Creating+one+project+per+time.)](https://git.io/typing-svg)%23;Creating+one+project+per+time.
 <br/>
 
 <div align="center">
