@@ -3,6 +3,9 @@
 
 ![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
 ![Static Badge](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8)
+![Static Badge](https://img.shields.io/badge/VS%2520Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00B4D8)
+![Static Badge](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00E5FF)
+![Static Badge](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8)
 
 
 
