@@ -7,6 +7,8 @@
 
 <br/>
 
+![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
+
 ### `{ about_me }`
 
 Sou iniciante em desenvolvimento e edição de software, focado em construir uma base sólida na programação. Atualmente estudo lógica, automação e criação de aplicações utilizando **Python**, **C#** e **VS Code**, sempre buscando evoluir um projeto de cada vez.
