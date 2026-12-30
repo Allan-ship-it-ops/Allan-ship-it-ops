@@ -8,7 +8,8 @@
 <br/>
 
 ![Static Badge](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00E5FF)
-![Static Badge](https://img.shields.io/badge/C%2523-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8) 
+![Static Badge](https://img.shields.io/badge/CSharp-0D1117?style=for-the-badge&logo=csharp&logoColor=38BDF8)
+
 
 
 ### `{ about_me }`
