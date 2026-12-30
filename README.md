@@ -50,7 +50,7 @@ I am a beginner in software development and editing, focused on building a solid
 
 ```python
 haters_log = {
-    "FênixSpeedy": {
+    "FênixSpeedy-chan": {
         "comment": "Melhore",
         "contribution": "Motivação gratuita pra v2.0",
         "own_github_profile": None  # 404 Not Found
