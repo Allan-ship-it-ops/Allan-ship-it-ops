@@ -31,7 +31,7 @@ I am a beginner in software development and editing, focused on building a solid
 
 <div align="center">
 
-![GitHub Streak](./profile/streak.svg)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Allan-ship-it-ops%20&theme=tokyonight&hide_border=verdadeiro&short_numbers=falso)](https://git.io/streak-stats)
 
 </div>
 
@@ -56,3 +56,4 @@ haters_log = {
         "own_github_profile": None  # 404 Not Found
     }
 }
+```
