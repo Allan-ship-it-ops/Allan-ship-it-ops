@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://vercel.app" width="100%" alt="Banner" />
+  <img src="https://vercel.app•%20C%23%20•%20VS%20Code&descSize=16&descColor=00E5FF&descAlignY=75" width="100%" alt="Banner" />
 </div>
 
 <br/>
