@@ -40,9 +40,9 @@ I am a beginner in software development and editing, focused on building a solid
 
 ### `{ projects }`
 
-| Under Construction | Next Steps |
+| [`file-organizer-py`](https://github.com) | [`cli-task-manager-cs`](https://github.com) |
 | :--- | :--- |
-| Study projects in **Python** and **C#** currently being developed and organized. | Exploring new libraries, automation scripts, and clean coding practices. |
+| Automated CLI script built with **Python** to categorize and organize local files by extension. | Console task manager built with **C#** and **.NET** featuring local JSON persistence. |
 
 <br/>
 
