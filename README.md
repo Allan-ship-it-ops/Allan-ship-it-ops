@@ -43,6 +43,8 @@ I am a beginner in software development and editing, focused on building a solid
 | [`file-organizer-py`](https://github.com) | [`cli-task-manager-cs`](https://github.com) |
 | :--- | :--- |
 | Automated CLI script built with **Python** to categorize and organize local files by extension. | Console task manager built with **C#** and **.NET** featuring local JSON persistence. |
+| [`password-vault-cli`](https://github.com) | **`Next Project`** |
+| Cryptographically secure password generator and strength analyzer built with **Python**. | More **C#** and **Python** tools coming soon. |
 
 <br/>
 
