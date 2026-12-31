@@ -51,7 +51,7 @@ I am a beginner in software development and editing, focused on building a solid
         <img src="https://img.shields.io/badge/CLI-1E293B?style=flat-square" />
         <img src="https://img.shields.io/badge/Automation-0284C7?style=flat-square" />
       </p>
-      <a href="https://github.com">
+      <a href="https://github.com/Allan-ship-it-ops/file-organizer-py">
         <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=00E5FF" />
       </a>
     </td>
@@ -64,7 +64,7 @@ I am a beginner in software development and editing, focused on building a solid
         <img src="https://img.shields.io/badge/.NET-003554?style=flat-square" />
         <img src="https://img.shields.io/badge/JSON-1E293B?style=flat-square" />
       </p>
-      <a href="https://github.com">
+      <a href="https://github.com/Allan-ship-it-ops/cli-task-manager-cs">
         <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=00E5FF" />
       </a>
     </td>
@@ -79,7 +79,7 @@ I am a beginner in software development and editing, focused on building a solid
         <img src="https://img.shields.io/badge/Security-0284C7?style=flat-square" />
         <img src="https://img.shields.io/badge/CLI-1E293B?style=flat-square" />
       </p>
-      <a href="https://github.com">
+      <a href="https://github.com/Allan-ship-it-ops/password-vault-cli">
         <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=00E5FF" />
       </a>
     </td>
@@ -92,7 +92,7 @@ I am a beginner in software development and editing, focused on building a solid
         <img src="https://img.shields.io/badge/.NET-003554?style=flat-square" />
         <img src="https://img.shields.io/badge/Diagnostics-0284C7?style=flat-square" />
       </p>
-      <a href="https://github.com">
+      <a href="https://github.com/Allan-ship-it-ops/system-monitor-cs">
         <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=00E5FF" />
       </a>
     </td>
