@@ -1,6 +1,6 @@
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00E5FF&center=true&width=435&lines=Maintenable;Python+%26+C%23;Automation;Clean+Code)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00E5FF&center=true&width=600&&background=0A0C10&border=1E293B&borderRadius=12&width=600&height=65&lines=Maintenable;Python+%26+C%23;Automation;Clean+Code)](https://git.io/typing-svg)
   
 </div>
 
